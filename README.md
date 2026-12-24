@@ -62,6 +62,6 @@ A number that looks wrong is worth an issue here.
 
 ## Cite and license
 
-Labweave. *What early drug development costs: contracts of US agencies* [Data set]. https://labweave.co/labs/drug-development
+Labweave. *What early drug development costs: contracts of US agencies* [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25586292](https://doi.org/10.5281/zenodo.25586292)
 
 The compiled data and this README are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Labweave is not connected to the agencies or the companies in it.
