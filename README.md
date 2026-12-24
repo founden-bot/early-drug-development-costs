@@ -1,2 +1,67 @@
-# early-drug-development-costs
-What US agencies paid for early drug development, contract by contract: ADME and PK studies, IND-enabling safety packages, GMP batches and Phase 1 trials. 146 contracts, CSV and JSON.
+# What early drug development costs: 146 contracts of US agencies
+
+Labs, manufacturers and clinics rarely print what they charge to bring a drug to its first trial in people. The US government orders the same work and publishes what it pays. This dataset lists those contracts one by one, from tests in the dish to the end of a first trial, with what each one bought.
+
+**Records read: 2026-12-24** · 146 contracts · $147,567,932 · started 2010 to 2026
+
+| File | What it holds |
+|---|---|
+| [`data/contracts.csv`](data/contracts.csv) / [`json`](data/contracts.json) | One row per contract: the kind of work, what was bought, who did it, which agency paid, first and last year, dollars paid, the same in prices of 2024, the award number and a link to the official record |
+| [`data/kinds-of-work.csv`](data/kinds-of-work.csv) / [`json`](data/kinds-of-work.json) | One row per kind of work with four contracts or more: lowest, lower quarter, middle, upper quarter and highest, and the middle in prices of 2024 |
+
+## The middle of each kind of work
+
+| Work | Contracts | Lowest | Middle | Highest | Middle in prices of 2024 |
+|---|---|---|---|---|---|
+| [ADME panel](https://labweave.co/labs/testing/adme-panel) | 7 | $21,880 | **$38,250** | $157,158 | $39,378 |
+| [Permeability test (Caco-2 or PAMPA)](https://labweave.co/labs/testing/permeability) | 4 | $15,660 | **$25,340** | $51,200 | $30,026 |
+| [CYP inhibition test](https://labweave.co/labs/testing/cyp-inhibition) | 5 | $21,880 | **$28,052** | $65,760 | $30,068 |
+| [hERG test](https://labweave.co/labs/testing/herg) | 6 | $28,052 | **$32,738** | $39,144 | $44,650 |
+| [PK study in animals](https://labweave.co/labs/testing/pk-study) | 20 | $4,130 | **$24,472** | $168,375 | $25,595 |
+| [IND-enabling study package](https://labweave.co/labs/safety-studies/ind-enabling-studies) | 9 | $1,189,391 | **$1,759,706** | $2,805,430 | $2,266,325 |
+| [Dose range finding study](https://labweave.co/labs/safety-studies/dose-range-finding-study) | 5 | $62,550 | **$141,107** | $333,044 | $186,753 |
+| [Phase 1 trial](https://labweave.co/labs/drug-development/phase-1-trial) | 13 | $1,364,884 | **$2,505,456** | $4,686,999 | $2,505,456 |
+| [Bioequivalence study](https://labweave.co/labs/drug-development/bioequivalence-study) | 6 | $744,067 | **$1,386,145** | $1,845,195 | $1,446,778 |
+| [GMP batch of a small molecule or peptide](https://labweave.co/labs/drug-development/gmp-manufacturing) | 16 | $84,931 | **$316,591** | $1,725,000 | $367,780 |
+| [Viral vector](https://labweave.co/labs/drug-development/viral-vector-manufacturing) | 12 | $198,308 | **$466,750** | $803,500 | $520,090 |
+| [Antibody or other protein](https://labweave.co/labs/drug-development/antibody-manufacturing) | 7 | $400,000 | **$4,417,445** | $17,241,407 | $5,420,155 |
+| [Vaccine lot for a trial](https://labweave.co/labs/drug-development/vaccine-manufacturing) | 11 | $131,255 | **$419,873** | $4,683,305 | $432,257 |
+| [Smaller trial in people](https://labweave.co/labs/drug-development/phase-1-trial) | 11 | $96,000 | **$364,672** | $1,214,305 | $466,684 |
+| [Storage (stability) tests alone](https://labweave.co/labs/drug-development/gmp-manufacturing) | 4 | $45,200 | **$51,609** | $62,100 | $59,773 |
+
+## Whole programs, up to the end of the first trial
+
+The middle of each step, added up. The team, patents and failed compounds come on top.
+
+| Drug | As paid | In prices of 2024 |
+|---|---|---|
+| Small molecule or peptide | $4.6 million | $5.2 million |
+| Antibody | $8.7 million | $10.2 million |
+| Gene or cell therapy | $4.7 million | $5.3 million |
+| Vaccine | $4.7 million | $5.2 million |
+| Copy of a drug that exists | $1.7 million | $1.8 million |
+
+[Add up your own steps](https://labweave.co/labs/drug-development/budget).
+
+## How it was made
+
+- The contracts come from [USAspending.gov](https://www.usaspending.gov). We searched for each kind of work, by its usual names, among contracts since October 2008.
+- What a contract bought was read from its description and filed one by one under one kind of work, or several where the description names them. A contract stays out when its description names no clear work.
+- For making a drug and for trials in people, contracts that were paid only in part are left out too.
+- `usd` is what the agency has obligated on the whole contract. One contract can hold more than one thing, such as a batch and its storage tests. The description says what could be read.
+- `usd_in_prices_of_2024` raises that sum by US consumer prices from the contract's first year to 2024 ([World Bank](https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=US)). A newer contract stays as it is.
+- Names of private persons are left out.
+
+## What it can't tell you
+
+- It is no random sample. Agencies buy for their own programs, so cancer, infections, pain and rare diseases are common.
+- Agencies often buy through a large contractor, who adds a part for itself. A company that orders directly can pay less.
+- No contract for safety studies says that it was for an antibody, a virus or a vaccine.
+
+A number that looks wrong is worth an issue here.
+
+## Cite and license
+
+Labweave. *What early drug development costs: contracts of US agencies* [Data set]. https://labweave.co/labs/drug-development
+
+The compiled data and this README are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Labweave is not connected to the agencies or the companies in it.

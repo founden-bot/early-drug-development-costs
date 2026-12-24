@@ -1,0 +1,16 @@
+stage,work,contracts,lowest,lower_quarter,middle,upper_quarter,highest,middle_in_prices_of_2024,labweave_page
+tests in the dish,ADME panel,7,21880,26335,38250,98704,157158,39378,https://labweave.co/labs/testing/adme-panel
+tests in the dish,Permeability test (Caco-2 or PAMPA),4,15660,20886,25340,33839,51200,30026,https://labweave.co/labs/testing/permeability
+tests in the dish,CYP inhibition test,5,21880,24138,28052,61680,65760,30068,https://labweave.co/labs/testing/cyp-inhibition
+tests in the dish,hERG test,6,28052,28860,32738,36477,39144,44650,https://labweave.co/labs/testing/herg
+studies in animals,PK study in animals,20,4130,15338,24472,48246,168375,25595,https://labweave.co/labs/testing/pk-study
+studies in animals,IND-enabling study package,9,1189391,1726546,1759706,1907639,2805430,2266325,https://labweave.co/labs/safety-studies/ind-enabling-studies
+studies in animals,Dose range finding study,5,62550,119495,141107,179557,333044,186753,https://labweave.co/labs/safety-studies/dose-range-finding-study
+first trials in people,Phase 1 trial,13,1364884,1737263,2505456,2773098,4686999,2505456,https://labweave.co/labs/drug-development/phase-1-trial
+first trials in people,Bioequivalence study,6,744067,1060919,1386145,1563814,1845195,1446778,https://labweave.co/labs/drug-development/bioequivalence-study
+making the drug for people,GMP batch of a small molecule or peptide,16,84931,180375,316591,731287,1725000,367780,https://labweave.co/labs/drug-development/gmp-manufacturing
+making the drug for people,Viral vector,12,198308,288069,466750,655750,803500,520090,https://labweave.co/labs/drug-development/viral-vector-manufacturing
+making the drug for people,Antibody or other protein,7,400000,1335397,4417445,11086290,17241407,5420155,https://labweave.co/labs/drug-development/antibody-manufacturing
+making the drug for people,Vaccine lot for a trial,11,131255,339743,419873,766183,4683305,432257,https://labweave.co/labs/drug-development/vaccine-manufacturing
+first trials in people,Smaller trial in people,11,96000,265008,364672,486230,1214305,466684,https://labweave.co/labs/drug-development/phase-1-trial
+making the drug for people,Storage (stability) tests alone,4,45200,46638,51609,57600,62100,59773,https://labweave.co/labs/drug-development/gmp-manufacturing
