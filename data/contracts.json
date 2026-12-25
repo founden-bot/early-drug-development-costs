@@ -450,20 +450,6 @@
  {
   "stage": "studies in animals",
   "work": "PK study in animals",
-  "description": "One compound in mouse food, at three doses",
-  "done_by": "Pharmaron",
-  "paid_by": "National Institutes of Health",
-  "first_year": 2023,
-  "last_year": 2024,
-  "usd": 26100,
-  "usd_in_prices_of_2024": 26870,
-  "award_id": "75N95023P00291",
-  "official_record": "https://www.usaspending.gov/award/CONT_AWD_75N95023P00291_7529_-NONE-_-NONE-",
-  "labweave_page": "https://labweave.co/labs/testing/pk-study"
- },
- {
-  "stage": "studies in animals",
-  "work": "PK study in animals",
   "description": "One compound in three forms, in mouse food and by injection",
   "done_by": "Pharmaron",
   "paid_by": "National Institutes of Health",
@@ -473,6 +459,20 @@
   "usd_in_prices_of_2024": 26870,
   "award_id": "75N95023P00287",
   "official_record": "https://www.usaspending.gov/award/CONT_AWD_75N95023P00287_7529_-NONE-_-NONE-",
+  "labweave_page": "https://labweave.co/labs/testing/pk-study"
+ },
+ {
+  "stage": "studies in animals",
+  "work": "PK study in animals",
+  "description": "One compound in mouse food, at three doses",
+  "done_by": "Pharmaron",
+  "paid_by": "National Institutes of Health",
+  "first_year": 2023,
+  "last_year": 2024,
+  "usd": 26100,
+  "usd_in_prices_of_2024": 26870,
+  "award_id": "75N95023P00291",
+  "official_record": "https://www.usaspending.gov/award/CONT_AWD_75N95023P00291_7529_-NONE-_-NONE-",
   "labweave_page": "https://labweave.co/labs/testing/pk-study"
  },
  {
