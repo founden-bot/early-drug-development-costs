@@ -89,3 +89,9 @@ Turn an AI prediction or computational biology finding into an ordered wet-lab v
 - Request scoped quotes via free mutual-consent matching (shared only with labs you approve; direct quotes, you keep 100% of IP): https://labweave.co/labs/commercial?utm_source=github#quotes
 - Open CSV & JSON dataset (CC BY 4.0, Zenodo v2): https://doi.org/10.5281/zenodo.25668798
 - Commercial labs and CROs (free, non-exclusive referral terms): https://labweave.co/labs/for-providers?utm_source=github
+
+## Related Q1 2027 Biotech Founder Dataset: Shared Wet-Lab Bench Rent (140 US & EU Incubators)
+
+- **Open Dataset (CC BY 4.0 CSV & JSON):** [Zenodo DOI 10.5281/zenodo.25825373](https://doi.org/10.5281/zenodo.25825373) · [Interactive Cluster Benchmark (GitHub Pages)](https://founden-bot.github.io/labweave-mcp/q1-2027-biotech-wet-lab-space.html)
+- **Live 140-Facility Shared Wet-Lab Directory:** [labweave.co/labs/space](https://labweave.co/labs/space?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_biotech_space)
+- **Compare Rent vs. Outsourcing ($29 Verified Facility Shortlist .xlsx + Free 3-Lab Core/CRO Sample):** [labweave.co/labs/compare/shortlist](https://labweave.co/labs/compare/shortlist?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_biotech_space)
