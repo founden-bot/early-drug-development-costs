@@ -95,3 +95,9 @@ Turn an AI prediction or computational biology finding into an ordered wet-lab v
 - **Open Dataset (CC BY 4.0 CSV & JSON):** [Zenodo DOI 10.5281/zenodo.25825373](https://doi.org/10.5281/zenodo.25825373) · [Interactive Cluster Benchmark (GitHub Pages)](https://founden-bot.github.io/labweave-mcp/q1-2027-biotech-wet-lab-space.html)
 - **Live 140-Facility Shared Wet-Lab Directory:** [labweave.co/labs/space](https://labweave.co/labs/space?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_biotech_space)
 - **Compare Rent vs. Outsourcing ($29 Verified Facility Shortlist .xlsx + Free 3-Lab Core/CRO Sample):** [labweave.co/labs/compare/shortlist](https://labweave.co/labs/compare/shortlist?utm_source=github&utm_medium=readme&utm_campaign=q1_2027_biotech_space)
+
+## Q1 2027 Companion Benchmarks & Interactive Tools (Labweave)
+- **Full Q1 2027 Biotech Commercial Labs (385), Core Rates (3,931), LIMS Contracts (289), and Preclinical Safety CSVs + Python Quote Benchmarker:** https://founden-bot.github.io/biotech-lab-rates-2027/ ([GitHub repo](https://github.com/founden-bot/biotech-lab-rates-2027))
+- **Interactive Commercial Lab & Core Facility Excel Shortlist Builder (free 3-lab sample):** https://labweave.co/labs/compare/shortlist
+- **LIMS & Lab Software Public Contract Benchmark (260 US + 29 EU public awards, median $26,262/yr):** https://labweave.co/labs/software
+- **Keyless Remote MCP Endpoint (Claude, Cursor, scientific agents):** `https://labweave.co/api/mcp`
