@@ -1,0 +1,7 @@
+# Preclinical Toxicology, Safety Studies & Phase 1 Drug Development Costs (2027) (Labweave, CC BY 4.0)
+> Open CC BY 4.0 benchmark of 43 published preclinical safety and toxicology study prices plus 146 verified federal drug development and manufacturing contracts.
+
+- Preclinical Safety Study Prices: https://labweave.co/labs/safety-studies
+- Drug Program Budget Calculator: https://labweave.co/labs/drug-development/budget
+- Interactive Google Colab Notebook: https://colab.research.google.com/github/founden-bot/biotech-lab-rates-2027/blob/main/notebooks/Q1_2027_Biotech_Lab_Rates_Benchmark.ipynb
+- Keyless Remote MCP Server: https://labweave.co/api/mcp (docs: https://labweave.co/assistants)
